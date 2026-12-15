@@ -49,3 +49,6 @@ venv_agentsearch/
 anti
 anti.exe
 
+# Agent tooling artifacts
+.atl/
+.engram/

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Anti-Agent — Local-First Autonomous AI Agent">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080F"/>
+      <stop offset="50%" stop-color="#111022"/>
+      <stop offset="100%" stop-color="#0A101C"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="84%" cy="78%" r="46%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#27273F" stroke-width="1.5"/>
+
+  <!-- Emblem -->
+  <g transform="translate(58, 72)">
+    <rect width="74" height="74" rx="18" fill="#0F1020" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1.5"/>
+    <path d="M 37 16 L 56 56 L 45 56 L 41 46 L 33 46 L 29 56 L 18 56 Z" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="37" cy="36" r="3" fill="#22D3EE"/>
+  </g>
+
+  <!-- Title -->
+  <text x="156" y="106" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="46" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">Anti-Agent</text>
+  <rect x="424" y="76" width="122" height="28" rx="14" fill="#141229" stroke="#C084FC" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="485" y="95" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#C084FC">v1.6 Quantum</text>
+
+  <text x="156" y="142" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="18" fill="#94A3B8">Agente IA local-first con memoria persistente (Engram), sandbox Docker y evolución de skills</text>
+
+  <!-- Stat Pills -->
+  <g transform="translate(58, 190)" font-family="Segoe UI, Inter, system-ui, sans-serif">
+    <rect x="0" y="0" width="252" height="68" rx="12" fill="#0F1020" fill-opacity="0.9" stroke="#C084FC" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="18" y="28" font-size="12" font-weight="700" fill="#C084FC" letter-spacing="0.6">MEMORIA ENGRAM</text>
+    <text x="18" y="51" font-size="14" fill="#E2E8F0">SQLite FTS5 + Grafo + Decay</text>
+
+    <rect x="272" y="0" width="252" height="68" rx="12" fill="#0F1020" fill-opacity="0.9" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="290" y="28" font-size="12" font-weight="700" fill="#22D3EE" letter-spacing="0.6">SANDBOX DOCKER</text>
+    <text x="290" y="51" font-size="14" fill="#E2E8F0">Sin red · cap-drop=ALL</text>
+
+    <rect x="544" y="0" width="252" height="68" rx="12" fill="#0F1020" fill-opacity="0.9" stroke="#34D399" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="562" y="28" font-size="12" font-weight="700" fill="#34D399" letter-spacing="0.6">MULTI-PROVEEDOR</text>
+    <text x="562" y="51" font-size="14" fill="#E2E8F0">LM Studio · Ollama · Cloud</text>
+
+    <rect x="816" y="0" width="268" height="68" rx="12" fill="#0F1020" fill-opacity="0.9" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="834" y="28" font-size="12" font-weight="700" fill="#F59E0B" letter-spacing="0.6">INTERFACES</text>
+    <text x="834" y="51" font-size="14" fill="#E2E8F0">TUI Go · Web Dashboard · CLI</text>
+  </g>
+</svg>

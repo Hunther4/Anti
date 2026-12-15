@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Arquitectura de Anti-Agent">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080F"/>
+      <stop offset="100%" stop-color="#111022"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E293B" stroke-width="0.65" opacity="0.45"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C084FC"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="470" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="470" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="468" rx="15" fill="none" stroke="#27273F" stroke-width="1.5"/>
+
+  <text x="36" y="42" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">ARQUITECTURA DE ANTI-AGENT</text>
+  <text x="36" y="64" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13" fill="#94A3B8">Ciclo autónomo: entrada (TUI/Web/CLI) → orquestación + evolución → memoria Engram, sandbox Docker y proveedores LLM</text>
+
+  <!-- Col 1: Interfaces -->
+  <g transform="translate(36, 92)">
+    <rect width="232" height="340" rx="14" fill="#0F1020" fill-opacity="0.92" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="18" y="30" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" fill="#C084FC" letter-spacing="0.8">1. INTERFACES</text>
+    <text x="18" y="48" font-family="Consolas, monospace" font-size="11" fill="#64748B">Go TUI · Web · CLI</text>
+
+    <rect x="16" y="72" width="200" height="68" rx="9" fill="#1E1B3A" fill-opacity="0.65" stroke="#334155"/>
+    <text x="28" y="96" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">TUI Bubble Tea (Go)</text>
+    <text x="28" y="116" font-family="Consolas, monospace" font-size="11" fill="#C084FC">./anti</text>
+
+    <rect x="16" y="158" width="200" height="68" rx="9" fill="#1E1B3A" fill-opacity="0.65" stroke="#334155"/>
+    <text x="28" y="182" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Web Dashboard</text>
+    <text x="28" y="202" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">server.py (:8000)</text>
+
+    <rect x="16" y="244" width="200" height="68" rx="9" fill="#1E1B3A" fill-opacity="0.65" stroke="#334155"/>
+    <text x="28" y="268" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Modo CLI &amp; MCP</text>
+    <text x="28" y="288" font-family="Consolas, monospace" font-size="11" fill="#94A3B8">main.py · mcp_server.py</text>
+  </g>
+
+  <!-- Col 2: Core Agent Loop -->
+  <g transform="translate(314, 92)">
+    <rect width="268" height="340" rx="14" fill="#0F1020" fill-opacity="0.92" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="18" y="30" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" fill="#22D3EE" letter-spacing="0.8">2. MOTOR DEL AGENTE</text>
+    <text x="18" y="48" font-family="Consolas, monospace" font-size="11" fill="#64748B">src/agent.py · brain.py</text>
+
+    <rect x="16" y="66" width="236" height="54" rx="9" fill="#1E293B" fill-opacity="0.7" stroke="#334155"/>
+    <text x="28" y="88" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Context &amp; Compactor</text>
+    <text x="28" y="106" font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#94A3B8">Prompt Builder + compactación</text>
+
+    <rect x="16" y="132" width="236" height="54" rx="9" fill="#1E293B" fill-opacity="0.7" stroke="#334155"/>
+    <text x="28" y="154" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Tool Orchestrator &amp; Plugins</text>
+    <text x="28" y="172" font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#94A3B8">@anti_tool · parsers · búsqueda</text>
+
+    <rect x="16" y="198" width="236" height="54" rx="9" fill="#1E293B" fill-opacity="0.7" stroke="#334155"/>
+    <text x="28" y="220" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">PRM Scorer &amp; Skill Evolver</text>
+    <text x="28" y="238" font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#94A3B8">Evalúa pasos y refina skills</text>
+
+    <rect x="16" y="264" width="236" height="54" rx="9" fill="#1E293B" fill-opacity="0.7" stroke="#334155"/>
+    <text x="28" y="286" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Memory Consolidator</text>
+    <text x="28" y="304" font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#94A3B8">Async · fusiona engrams + decay</text>
+  </g>
+
+  <!-- Col 3: Execution & Persistence -->
+  <g transform="translate(628, 92)">
+    <rect width="252" height="340" rx="14" fill="#0F1020" fill-opacity="0.92" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="18" y="30" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" fill="#34D399" letter-spacing="0.8">3. MEMORIA Y SANDBOX</text>
+    <text x="18" y="48" font-family="Consolas, monospace" font-size="11" fill="#64748B">Aislamiento + Persistencia</text>
+
+    <rect x="16" y="74" width="220" height="106" rx="9" fill="#1E293B" fill-opacity="0.75" stroke="#34D399" stroke-opacity="0.35"/>
+    <text x="28" y="98" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Engram Memory</text>
+    <text x="28" y="118" font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#94A3B8">SQLite FTS5 + grafo de</text>
+    <text x="28" y="134" font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#94A3B8">entidades y relaciones</text>
+    <text x="28" y="160" font-family="Consolas, monospace" font-size="10" fill="#34D399">anti --mem-search</text>
+
+    <rect x="16" y="198" width="220" height="114" rx="9" fill="#1E293B" fill-opacity="0.75" stroke="#334155"/>
+    <text x="28" y="222" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Docker Sandbox</text>
+    <text x="28" y="242" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">--network=none</text>
+    <text x="28" y="259" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">--memory=512m --cpus=1.0</text>
+    <text x="28" y="276" font-family="Consolas, monospace" font-size="10.5" fill="#94A3B8">--cap-drop=ALL</text>
+    <text x="28" y="296" font-family="Segoe UI, Inter, sans-serif" font-size="10.5" fill="#F59E0B">Sin fallback al host</text>
+  </g>
+
+  <!-- Col 4: LLM Providers -->
+  <g transform="translate(926, 92)">
+    <rect width="238" height="340" rx="14" fill="#0F1020" fill-opacity="0.92" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.4"/>
+    <text x="18" y="30" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700" fill="#F59E0B" letter-spacing="0.8">4. PROVEEDORES LLM</text>
+    <text x="18" y="48" font-family="Consolas, monospace" font-size="11" fill="#64748B">provider: "auto"</text>
+
+    <rect x="16" y="74" width="206" height="104" rx="9" fill="#1E293B" fill-opacity="0.75" stroke="#F59E0B" stroke-opacity="0.35"/>
+    <text x="28" y="98" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Locales (Prioritarios)</text>
+    <text x="28" y="120" font-family="Consolas, monospace" font-size="11" fill="#34D399">LM Studio (:1234/v1)</text>
+    <text x="28" y="140" font-family="Consolas, monospace" font-size="11" fill="#34D399">Ollama (:11434)</text>
+    <text x="28" y="162" font-family="Segoe UI, Inter, sans-serif" font-size="11" fill="#94A3B8">Auto-detección local</text>
+
+    <rect x="16" y="198" width="206" height="114" rx="9" fill="#1E293B" fill-opacity="0.75" stroke="#334155"/>
+    <text x="28" y="222" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Cloud (Opcionales)</text>
+    <text x="28" y="244" font-family="Segoe UI, Inter, sans-serif" font-size="11.5" fill="#94A3B8">OpenAI · Anthropic</text>
+    <text x="28" y="264" font-family="Segoe UI, Inter, sans-serif" font-size="11.5" fill="#94A3B8">Gemini · DeepSeek</text>
+    <text x="28" y="284" font-family="Segoe UI, Inter, sans-serif" font-size="11.5" fill="#94A3B8">Minimax · OpenAI-compat</text>
+  </g>
+
+  <!-- Animated Flows -->
+  <path d="M 268 262 L 314 262" fill="none" stroke="#C084FC" stroke-width="2" marker-end="url(#arrowPurple)"/>
+  <circle r="4" fill="#C084FC" filter="url(#glow)">
+    <animateMotion dur="1.8s" repeatCount="indefinite" path="M 268 262 L 314 262"/>
+  </circle>
+
+  <path d="M 582 220 L 628 220" fill="none" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrowCyan)"/>
+  <circle r="4" fill="#22D3EE" filter="url(#glow)">
+    <animateMotion dur="1.8s" begin="0.4s" repeatCount="indefinite" path="M 582 220 L 628 220"/>
+  </circle>
+
+  <path d="M 880 220 L 926 220" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <circle r="4" fill="#34D399" filter="url(#glow)">
+    <animateMotion dur="1.8s" begin="0.8s" repeatCount="indefinite" path="M 880 220 L 926 220"/>
+  </circle>
+</svg>
