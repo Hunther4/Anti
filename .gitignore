@@ -29,6 +29,8 @@ logs/
 extras/scratch/
 lectura/
 workspace/*.db
+*.db-wal
+*.db-shm
 workspace/Informe_*
 
 # Memoria del agente (Datos locales y personales)
