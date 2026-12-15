@@ -13,14 +13,6 @@
 
 ---
 
-## Arquitectura
-
-<p align="center">
-  <img src="assets/architecture.svg" alt="Arquitectura de Anti-Agent" width="100%" />
-</p>
-
----
-
 ## Características
 
 - **Multi-Proveedor (`provider: "auto"`):** Detecta automáticamente backends locales (**LM Studio**, **Ollama**) o usa proveedores cloud (**OpenAI**, **Gemini**, **Anthropic**, **DeepSeek**, **Minimax** o cualquier endpoint compatible con OpenAI).
